@@ -635,15 +635,16 @@ fn check(world: &World, sql: &str, ordered: bool) -> usize {
     expected.len()
 }
 
+fn setting(name: &str) -> Option<u64> {
+    std::env::var(name).ok().and_then(|text| text.parse().ok())
+}
+
 fn rounds() -> usize {
-    std::env::var("QUARRY_FUZZ_ROUNDS")
-        .ok()
-        .and_then(|text| text.parse().ok())
-        .unwrap_or(150)
+    setting("QUARRY_FUZZ_ROUNDS").unwrap_or(150) as usize
 }
 
 fn compare_with_sqlite(seed: u64, nesting: usize, max_rows: usize) {
-    let mut random = Random(seed);
+    let mut random = Random(seed ^ setting("QUARRY_FUZZ_SEED").unwrap_or(0));
     let (mut checked, mut with_rows) = (0, 0);
     for _ in 0..rounds() {
         let world = build_world(&mut random, max_rows);

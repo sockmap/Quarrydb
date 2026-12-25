@@ -5,6 +5,7 @@ pub mod exec;
 pub mod expr;
 pub mod functions;
 pub mod lexer;
+pub mod output;
 pub mod parser;
 pub mod plan;
 pub mod storage;

@@ -1,5 +1,6 @@
 pub mod ast;
 pub mod error;
+pub mod exec;
 pub mod expr;
 pub mod functions;
 pub mod lexer;

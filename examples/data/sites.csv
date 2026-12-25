@@ -1,0 +1,7 @@
+id,name,stone,depth_m,active
+1,North Bench,granite,412.5,True
+2,Heron Pit,limestone,88.0,True
+3,Old Kiln,limestone,61.25,False
+4,Blackwall,basalt,230.0,True
+5,Cutler Ridge,slate,,True
+6,Dune Face,sandstone,19.75,True

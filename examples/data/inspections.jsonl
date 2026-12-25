@@ -1,0 +1,240 @@
+{"id": 1, "site_id": 1, "date": "2025-10-23", "passed": true, "readings": {"dust": 3.71, "noise": 61}}
+{"id": 2, "site_id": 6, "date": "2025-05-10", "passed": true, "readings": {"dust": 3.55, "noise": 90}}
+{"id": 3, "site_id": 4, "date": "2025-10-13", "passed": true, "readings": {"dust": 2.37, "noise": 92}}
+{"id": 4, "site_id": 1, "date": "2025-03-05", "passed": true, "readings": {"dust": 3.22, "noise": 71}}
+{"id": 5, "site_id": 5, "date": "2025-08-29", "passed": true, "readings": {"dust": 1.45, "noise": 96}}
+{"id": 6, "site_id": 3, "date": "2025-11-08", "passed": true, "readings": {"dust": 0.34, "noise": 82}}
+{"id": 7, "site_id": 4, "date": "2025-02-22", "passed": true, "readings": {"dust": 1.37, "noise": 90}}
+{"id": 8, "site_id": 6, "date": "2025-06-14", "passed": true, "readings": {"dust": 3.02, "noise": 80}}
+{"id": 9, "site_id": 4, "date": "2025-11-21", "passed": true, "readings": {"dust": 0.3, "noise": 71}}
+{"id": 10, "site_id": 2, "date": "2025-05-25", "passed": true, "readings": {"dust": 2.32, "noise": 88}}
+{"id": 11, "site_id": 3, "date": "2025-11-23", "passed": true, "readings": {"dust": 2.16, "noise": 62}}
+{"id": 12, "site_id": 3, "date": "2025-09-26", "passed": false, "readings": {"dust": 0.76, "noise": 67}, "notes": "loose guard rail"}
+{"id": 13, "site_id": 6, "date": "2025-11-12", "passed": true, "readings": {"dust": 1.78, "noise": 92}}
+{"id": 14, "site_id": 4, "date": "2025-04-05", "passed": true, "readings": {"dust": 2.83, "noise": 86}}
+{"id": 15, "site_id": 4, "date": "2025-01-07", "passed": true, "readings": {"dust": 1.7, "noise": 74}}
+{"id": 16, "site_id": 2, "date": "2025-02-23", "passed": true, "readings": {"dust": 1.87, "noise": 65}}
+{"id": 17, "site_id": 3, "date": "2025-04-05", "passed": true, "readings": {"dust": 1.89, "noise": 58}}
+{"id": 18, "site_id": 1, "date": "2025-07-13", "passed": true, "readings": {"dust": 0.59, "noise": 70}}
+{"id": 19, "site_id": 1, "date": "2025-02-09", "passed": true, "readings": {"dust": 3.12, "noise": 91}}
+{"id": 20, "site_id": 1, "date": "2025-08-20", "passed": true, "readings": {"dust": 1.28, "noise": 87}}
+{"id": 21, "site_id": 2, "date": "2025-07-10", "passed": true, "readings": {"dust": 3.81, "noise": 91}}
+{"id": 22, "site_id": 2, "date": "2025-04-02", "passed": true, "readings": {"dust": 2.26, "noise": 83}}
+{"id": 23, "site_id": 2, "date": "2025-10-06", "passed": true, "readings": {"dust": 3.23, "noise": 70}}
+{"id": 24, "site_id": 1, "date": "2025-08-19", "passed": true, "readings": {"dust": 1.17, "noise": 81}}
+{"id": 25, "site_id": 4, "date": "2025-03-22", "passed": true, "readings": {"dust": 3.08, "noise": 89}}
+{"id": 26, "site_id": 6, "date": "2025-09-09", "passed": true, "readings": {"dust": 2.23, "noise": 92}}
+{"id": 27, "site_id": 5, "date": "2025-01-05", "passed": true, "readings": {"dust": 0.36, "noise": 71}}
+{"id": 28, "site_id": 4, "date": "2025-06-29", "passed": true, "readings": {"dust": 2.36, "noise": 75}}
+{"id": 29, "site_id": 1, "date": "2025-12-01", "passed": true, "readings": {"dust": 3.89, "noise": 82}}
+{"id": 30, "site_id": 5, "date": "2025-07-07", "passed": true, "readings": {"dust": 3.78, "noise": 85}}
+{"id": 31, "site_id": 5, "date": "2025-04-20", "passed": true, "readings": {"dust": 1.45, "noise": 86}}
+{"id": 32, "site_id": 1, "date": "2025-05-19", "passed": true, "readings": {"dust": 2.2, "noise": 80}}
+{"id": 33, "site_id": 2, "date": "2025-06-16", "passed": true, "readings": {"dust": 2.67, "noise": 77}}
+{"id": 34, "site_id": 4, "date": "2025-07-14", "passed": false, "readings": {"dust": 0.68, "noise": 64}, "notes": "loose guard rail"}
+{"id": 35, "site_id": 4, "date": "2025-08-04", "passed": false, "readings": {"dust": 3.09, "noise": 78}, "notes": "loose guard rail"}
+{"id": 36, "site_id": 2, "date": "2025-04-28", "passed": true, "readings": {"dust": 2.02, "noise": 67}}
+{"id": 37, "site_id": 3, "date": "2025-06-13", "passed": false, "readings": {"dust": 1.49, "noise": 79}, "notes": "missing signage"}
+{"id": 38, "site_id": 6, "date": "2025-11-23", "passed": true, "readings": {"dust": 1.87, "noise": 71}}
+{"id": 39, "site_id": 5, "date": "2025-11-14", "passed": false, "readings": {"dust": 3.0, "noise": 83}, "notes": "dust above limit"}
+{"id": 40, "site_id": 1, "date": "2025-03-15", "passed": true, "readings": {"dust": 1.98, "noise": 93}}
+{"id": 41, "site_id": 6, "date": "2025-03-28", "passed": true, "readings": {"dust": 1.47, "noise": 71}}
+{"id": 42, "site_id": 3, "date": "2025-09-21", "passed": true, "readings": {"dust": 0.81, "noise": 67}}
+{"id": 43, "site_id": 2, "date": "2025-09-16", "passed": false, "readings": {"dust": 2.97, "noise": 61}, "notes": "dust above limit"}
+{"id": 44, "site_id": 1, "date": "2025-11-13", "passed": true, "readings": {"dust": 2.66, "noise": 76}}
+{"id": 45, "site_id": 5, "date": "2025-08-07", "passed": true, "readings": {"dust": 3.5, "noise": 79}}
+{"id": 46, "site_id": 2, "date": "2025-12-31", "passed": true, "readings": {"dust": 0.57, "noise": 85}}
+{"id": 47, "site_id": 4, "date": "2025-08-28", "passed": true, "readings": {"dust": 3.54, "noise": 62}}
+{"id": 48, "site_id": 1, "date": "2025-10-17", "passed": true, "readings": {"dust": 2.86, "noise": 65}}
+{"id": 49, "site_id": 4, "date": "2025-02-12", "passed": true, "readings": {"dust": 3.04, "noise": 94}}
+{"id": 50, "site_id": 1, "date": "2025-11-19", "passed": true, "readings": {"dust": 1.02, "noise": 68}}
+{"id": 51, "site_id": 6, "date": "2025-04-22", "passed": true, "readings": {"dust": 0.56, "noise": 78}}
+{"id": 52, "site_id": 4, "date": "2025-12-25", "passed": true, "readings": {"dust": 3.59, "noise": 76}}
+{"id": 53, "site_id": 6, "date": "2025-08-26", "passed": true, "readings": {"dust": 1.88, "noise": 75}}
+{"id": 54, "site_id": 1, "date": "2025-07-20", "passed": true, "readings": {"dust": 3.86, "noise": 88}}
+{"id": 55, "site_id": 5, "date": "2025-01-24", "passed": false, "readings": {"dust": 1.15, "noise": 69}, "notes": "dust above limit"}
+{"id": 56, "site_id": 5, "date": "2025-06-17", "passed": true, "readings": {"dust": 2.44, "noise": 61}}
+{"id": 57, "site_id": 1, "date": "2025-07-26", "passed": true, "readings": {"dust": 3.31, "noise": 70}}
+{"id": 58, "site_id": 1, "date": "2025-06-04", "passed": true, "readings": {"dust": 2.45, "noise": 89}}
+{"id": 59, "site_id": 4, "date": "2025-03-06", "passed": true, "readings": {"dust": 2.78, "noise": 72}}
+{"id": 60, "site_id": 2, "date": "2025-11-14", "passed": true, "readings": {"dust": 2.62, "noise": 96}}
+{"id": 61, "site_id": 4, "date": "2025-01-26", "passed": true, "readings": {"dust": 1.73, "noise": 58}}
+{"id": 62, "site_id": 2, "date": "2025-05-04", "passed": true, "readings": {"dust": 3.38, "noise": 67}}
+{"id": 63, "site_id": 3, "date": "2025-09-27", "passed": true, "readings": {"dust": 3.53, "noise": 59}}
+{"id": 64, "site_id": 4, "date": "2025-02-07", "passed": true, "readings": {"dust": 0.41, "noise": 71}}
+{"id": 65, "site_id": 5, "date": "2025-12-01", "passed": false, "readings": {"dust": 2.47, "noise": 76}, "notes": "missing signage"}
+{"id": 66, "site_id": 5, "date": "2025-06-13", "passed": true, "readings": {"dust": 0.49, "noise": 79}}
+{"id": 67, "site_id": 3, "date": "2025-12-09", "passed": true, "readings": {"dust": 0.44, "noise": 68}}
+{"id": 68, "site_id": 4, "date": "2025-10-10", "passed": true, "readings": {"dust": 0.63, "noise": 86}}
+{"id": 69, "site_id": 1, "date": "2025-02-15", "passed": true, "readings": {"dust": 1.6, "noise": 81}}
+{"id": 70, "site_id": 6, "date": "2025-01-06", "passed": true, "readings": {"dust": 1.39, "noise": 77}}
+{"id": 71, "site_id": 2, "date": "2025-02-23", "passed": true, "readings": {"dust": 2.12, "noise": 83}}
+{"id": 72, "site_id": 4, "date": "2025-06-30", "passed": true, "readings": {"dust": 1.15, "noise": 65}}
+{"id": 73, "site_id": 1, "date": "2025-08-07", "passed": true, "readings": {"dust": 3.27, "noise": 67}}
+{"id": 74, "site_id": 4, "date": "2025-03-11", "passed": true, "readings": {"dust": 3.88, "noise": 81}}
+{"id": 75, "site_id": 6, "date": "2025-08-10", "passed": false, "readings": {"dust": 0.35, "noise": 74}, "notes": "dust above limit"}
+{"id": 76, "site_id": 4, "date": "2025-09-28", "passed": true, "readings": {"dust": 0.91, "noise": 95}}
+{"id": 77, "site_id": 5, "date": "2025-05-28", "passed": false, "readings": {"dust": 2.0, "noise": 60}, "notes": "loose guard rail"}
+{"id": 78, "site_id": 1, "date": "2025-08-15", "passed": true, "readings": {"dust": 3.63, "noise": 76}}
+{"id": 79, "site_id": 3, "date": "2025-04-06", "passed": true, "readings": {"dust": 2.73, "noise": 60}}
+{"id": 80, "site_id": 4, "date": "2025-01-20", "passed": true, "readings": {"dust": 3.69, "noise": 67}}
+{"id": 81, "site_id": 6, "date": "2025-08-13", "passed": false, "readings": {"dust": 0.62, "noise": 79}, "notes": "missing signage"}
+{"id": 82, "site_id": 2, "date": "2025-04-28", "passed": true, "readings": {"dust": 1.9, "noise": 95}}
+{"id": 83, "site_id": 4, "date": "2025-07-11", "passed": true, "readings": {"dust": 1.86, "noise": 88}}
+{"id": 84, "site_id": 1, "date": "2025-01-20", "passed": true, "readings": {"dust": 0.89, "noise": 70}}
+{"id": 85, "site_id": 3, "date": "2025-01-15", "passed": true, "readings": {"dust": 3.17, "noise": 95}}
+{"id": 86, "site_id": 1, "date": "2025-08-29", "passed": false, "readings": {"dust": 2.8, "noise": 90}, "notes": "dust above limit"}
+{"id": 87, "site_id": 3, "date": "2025-08-03", "passed": true, "readings": {"dust": 1.9, "noise": 95}}
+{"id": 88, "site_id": 5, "date": "2025-08-19", "passed": true, "readings": {"dust": 3.7, "noise": 91}}
+{"id": 89, "site_id": 4, "date": "2025-12-03", "passed": true, "readings": {"dust": 3.87, "noise": 77}}
+{"id": 90, "site_id": 4, "date": "2025-09-12", "passed": true, "readings": {"dust": 1.91, "noise": 72}}
+{"id": 91, "site_id": 6, "date": "2025-07-06", "passed": true, "readings": {"dust": 2.34, "noise": 91}}
+{"id": 92, "site_id": 6, "date": "2025-11-20", "passed": true, "readings": {"dust": 2.95, "noise": 85}}
+{"id": 93, "site_id": 3, "date": "2025-11-14", "passed": true, "readings": {"dust": 2.15, "noise": 84}}
+{"id": 94, "site_id": 5, "date": "2025-08-03", "passed": true, "readings": {"dust": 0.21, "noise": 77}}
+{"id": 95, "site_id": 1, "date": "2025-11-21", "passed": true, "readings": {"dust": 2.89, "noise": 59}}
+{"id": 96, "site_id": 2, "date": "2025-06-09", "passed": true, "readings": {"dust": 0.7, "noise": 69}}
+{"id": 97, "site_id": 3, "date": "2025-01-10", "passed": true, "readings": {"dust": 0.27, "noise": 93}}
+{"id": 98, "site_id": 6, "date": "2025-11-04", "passed": false, "readings": {"dust": 1.2, "noise": 68}, "notes": "missing signage"}
+{"id": 99, "site_id": 2, "date": "2025-02-15", "passed": true, "readings": {"dust": 3.81, "noise": 96}}
+{"id": 100, "site_id": 1, "date": "2025-02-18", "passed": true, "readings": {"dust": 1.67, "noise": 69}}
+{"id": 101, "site_id": 1, "date": "2025-08-07", "passed": true, "readings": {"dust": 2.74, "noise": 91}}
+{"id": 102, "site_id": 5, "date": "2025-08-27", "passed": true, "readings": {"dust": 3.44, "noise": 61}}
+{"id": 103, "site_id": 6, "date": "2025-11-15", "passed": true, "readings": {"dust": 0.77, "noise": 69}}
+{"id": 104, "site_id": 5, "date": "2025-01-07", "passed": false, "readings": {"dust": 1.47, "noise": 69}, "notes": "dust above limit"}
+{"id": 105, "site_id": 4, "date": "2025-10-05", "passed": true, "readings": {"dust": 2.24, "noise": 94}}
+{"id": 106, "site_id": 2, "date": "2025-09-03", "passed": true, "readings": {"dust": 0.53, "noise": 86}}
+{"id": 107, "site_id": 5, "date": "2025-05-10", "passed": true, "readings": {"dust": 3.06, "noise": 85}}
+{"id": 108, "site_id": 2, "date": "2025-01-01", "passed": true, "readings": {"dust": 2.46, "noise": 75}}
+{"id": 109, "site_id": 3, "date": "2025-04-20", "passed": true, "readings": {"dust": 3.36, "noise": 61}}
+{"id": 110, "site_id": 5, "date": "2025-09-22", "passed": true, "readings": {"dust": 2.13, "noise": 84}}
+{"id": 111, "site_id": 1, "date": "2025-04-23", "passed": true, "readings": {"dust": 1.65, "noise": 91}}
+{"id": 112, "site_id": 3, "date": "2025-05-29", "passed": true, "readings": {"dust": 1.59, "noise": 68}}
+{"id": 113, "site_id": 4, "date": "2025-07-17", "passed": true, "readings": {"dust": 1.17, "noise": 89}}
+{"id": 114, "site_id": 5, "date": "2025-05-29", "passed": true, "readings": {"dust": 1.14, "noise": 92}}
+{"id": 115, "site_id": 4, "date": "2025-12-17", "passed": true, "readings": {"dust": 1.49, "noise": 76}}
+{"id": 116, "site_id": 2, "date": "2025-02-14", "passed": false, "readings": {"dust": 0.68, "noise": 61}, "notes": "loose guard rail"}
+{"id": 117, "site_id": 6, "date": "2025-02-07", "passed": true, "readings": {"dust": 3.1, "noise": 62}}
+{"id": 118, "site_id": 1, "date": "2025-10-17", "passed": true, "readings": {"dust": 0.85, "noise": 96}}
+{"id": 119, "site_id": 5, "date": "2025-05-30", "passed": true, "readings": {"dust": 0.92, "noise": 93}}
+{"id": 120, "site_id": 6, "date": "2025-07-18", "passed": false, "readings": {"dust": 2.73, "noise": 96}, "notes": "missing signage"}
+{"id": 121, "site_id": 5, "date": "2025-09-23", "passed": true, "readings": {"dust": 1.53, "noise": 61}}
+{"id": 122, "site_id": 1, "date": "2025-09-19", "passed": true, "readings": {"dust": 2.27, "noise": 88}}
+{"id": 123, "site_id": 2, "date": "2025-10-01", "passed": true, "readings": {"dust": 0.8, "noise": 86}}
+{"id": 124, "site_id": 5, "date": "2025-10-25", "passed": false, "readings": {"dust": 1.7, "noise": 61}, "notes": "loose guard rail"}
+{"id": 125, "site_id": 5, "date": "2025-04-22", "passed": true, "readings": {"dust": 3.29, "noise": 96}}
+{"id": 126, "site_id": 4, "date": "2025-08-08", "passed": true, "readings": {"dust": 2.75, "noise": 71}}
+{"id": 127, "site_id": 2, "date": "2025-06-16", "passed": true, "readings": {"dust": 1.59, "noise": 82}}
+{"id": 128, "site_id": 3, "date": "2025-06-16", "passed": true, "readings": {"dust": 0.76, "noise": 63}}
+{"id": 129, "site_id": 3, "date": "2025-06-23", "passed": true, "readings": {"dust": 3.19, "noise": 60}}
+{"id": 130, "site_id": 1, "date": "2025-01-14", "passed": false, "readings": {"dust": 2.86, "noise": 81}, "notes": "loose guard rail"}
+{"id": 131, "site_id": 6, "date": "2025-08-25", "passed": true, "readings": {"dust": 1.51, "noise": 89}}
+{"id": 132, "site_id": 1, "date": "2025-03-29", "passed": true, "readings": {"dust": 1.37, "noise": 84}}
+{"id": 133, "site_id": 6, "date": "2025-06-02", "passed": true, "readings": {"dust": 0.57, "noise": 76}}
+{"id": 134, "site_id": 1, "date": "2025-07-16", "passed": true, "readings": {"dust": 1.35, "noise": 69}}
+{"id": 135, "site_id": 6, "date": "2025-01-24", "passed": true, "readings": {"dust": 2.67, "noise": 59}}
+{"id": 136, "site_id": 5, "date": "2025-07-14", "passed": true, "readings": {"dust": 2.57, "noise": 82}}
+{"id": 137, "site_id": 2, "date": "2025-03-31", "passed": true, "readings": {"dust": 2.25, "noise": 60}}
+{"id": 138, "site_id": 6, "date": "2025-07-22", "passed": true, "readings": {"dust": 1.27, "noise": 81}}
+{"id": 139, "site_id": 2, "date": "2025-05-04", "passed": true, "readings": {"dust": 2.74, "noise": 62}}
+{"id": 140, "site_id": 1, "date": "2025-11-27", "passed": true, "readings": {"dust": 2.49, "noise": 90}}
+{"id": 141, "site_id": 3, "date": "2025-11-04", "passed": false, "readings": {"dust": 1.32, "noise": 93}, "notes": "missing signage"}
+{"id": 142, "site_id": 1, "date": "2025-10-01", "passed": true, "readings": {"dust": 1.79, "noise": 79}}
+{"id": 143, "site_id": 5, "date": "2025-07-05", "passed": true, "readings": {"dust": 3.24, "noise": 92}}
+{"id": 144, "site_id": 2, "date": "2025-03-04", "passed": false, "readings": {"dust": 1.4, "noise": 87}, "notes": "loose guard rail"}
+{"id": 145, "site_id": 3, "date": "2025-06-26", "passed": true, "readings": {"dust": 1.26, "noise": 96}}
+{"id": 146, "site_id": 5, "date": "2025-07-03", "passed": true, "readings": {"dust": 2.5, "noise": 74}}
+{"id": 147, "site_id": 1, "date": "2025-10-12", "passed": true, "readings": {"dust": 1.4, "noise": 63}}
+{"id": 148, "site_id": 6, "date": "2025-08-12", "passed": true, "readings": {"dust": 1.44, "noise": 90}}
+{"id": 149, "site_id": 6, "date": "2025-09-15", "passed": true, "readings": {"dust": 2.06, "noise": 91}}
+{"id": 150, "site_id": 6, "date": "2025-07-20", "passed": true, "readings": {"dust": 0.77, "noise": 64}}
+{"id": 151, "site_id": 1, "date": "2025-02-26", "passed": true, "readings": {"dust": 3.77, "noise": 79}}
+{"id": 152, "site_id": 3, "date": "2025-04-28", "passed": true, "readings": {"dust": 2.52, "noise": 75}}
+{"id": 153, "site_id": 3, "date": "2025-09-09", "passed": true, "readings": {"dust": 3.24, "noise": 69}}
+{"id": 154, "site_id": 2, "date": "2025-01-31", "passed": true, "readings": {"dust": 0.99, "noise": 76}}
+{"id": 155, "site_id": 3, "date": "2025-08-24", "passed": true, "readings": {"dust": 3.12, "noise": 77}}
+{"id": 156, "site_id": 3, "date": "2025-04-27", "passed": true, "readings": {"dust": 2.61, "noise": 95}}
+{"id": 157, "site_id": 6, "date": "2025-09-02", "passed": false, "readings": {"dust": 3.1, "noise": 87}, "notes": "loose guard rail"}
+{"id": 158, "site_id": 4, "date": "2025-04-26", "passed": true, "readings": {"dust": 0.73, "noise": 85}}
+{"id": 159, "site_id": 2, "date": "2025-07-29", "passed": true, "readings": {"dust": 2.21, "noise": 76}}
+{"id": 160, "site_id": 4, "date": "2025-01-22", "passed": true, "readings": {"dust": 1.84, "noise": 69}}
+{"id": 161, "site_id": 2, "date": "2025-02-02", "passed": true, "readings": {"dust": 2.23, "noise": 84}}
+{"id": 162, "site_id": 2, "date": "2025-08-28", "passed": true, "readings": {"dust": 2.89, "noise": 77}}
+{"id": 163, "site_id": 6, "date": "2025-11-18", "passed": true, "readings": {"dust": 3.04, "noise": 72}}
+{"id": 164, "site_id": 5, "date": "2025-10-29", "passed": true, "readings": {"dust": 2.01, "noise": 76}}
+{"id": 165, "site_id": 4, "date": "2025-07-28", "passed": true, "readings": {"dust": 0.52, "noise": 66}}
+{"id": 166, "site_id": 4, "date": "2025-07-21", "passed": true, "readings": {"dust": 0.31, "noise": 62}}
+{"id": 167, "site_id": 5, "date": "2025-10-13", "passed": false, "readings": {"dust": 3.03, "noise": 70}, "notes": "loose guard rail"}
+{"id": 168, "site_id": 6, "date": "2025-11-06", "passed": true, "readings": {"dust": 2.09, "noise": 90}}
+{"id": 169, "site_id": 4, "date": "2025-07-25", "passed": true, "readings": {"dust": 2.04, "noise": 68}}
+{"id": 170, "site_id": 3, "date": "2025-06-24", "passed": false, "readings": {"dust": 0.72, "noise": 91}, "notes": "dust above limit"}
+{"id": 171, "site_id": 2, "date": "2025-07-19", "passed": true, "readings": {"dust": 1.48, "noise": 96}}
+{"id": 172, "site_id": 1, "date": "2025-12-03", "passed": true, "readings": {"dust": 1.7, "noise": 73}}
+{"id": 173, "site_id": 4, "date": "2025-01-24", "passed": true, "readings": {"dust": 2.77, "noise": 73}}
+{"id": 174, "site_id": 2, "date": "2025-09-06", "passed": true, "readings": {"dust": 1.83, "noise": 94}}
+{"id": 175, "site_id": 6, "date": "2025-01-14", "passed": false, "readings": {"dust": 0.53, "noise": 80}, "notes": "dust above limit"}
+{"id": 176, "site_id": 3, "date": "2025-04-21", "passed": true, "readings": {"dust": 3.65, "noise": 87}}
+{"id": 177, "site_id": 4, "date": "2025-03-03", "passed": true, "readings": {"dust": 0.88, "noise": 95}}
+{"id": 178, "site_id": 6, "date": "2025-01-14", "passed": true, "readings": {"dust": 3.13, "noise": 93}}
+{"id": 179, "site_id": 5, "date": "2025-04-06", "passed": true, "readings": {"dust": 0.81, "noise": 90}}
+{"id": 180, "site_id": 1, "date": "2025-07-11", "passed": true, "readings": {"dust": 0.67, "noise": 70}}
+{"id": 181, "site_id": 3, "date": "2025-11-29", "passed": false, "readings": {"dust": 1.25, "noise": 69}, "notes": "missing signage"}
+{"id": 182, "site_id": 1, "date": "2025-02-04", "passed": true, "readings": {"dust": 3.43, "noise": 63}}
+{"id": 183, "site_id": 6, "date": "2025-06-05", "passed": true, "readings": {"dust": 0.38, "noise": 73}}
+{"id": 184, "site_id": 5, "date": "2025-09-19", "passed": true, "readings": {"dust": 0.74, "noise": 87}}
+{"id": 185, "site_id": 6, "date": "2025-03-10", "passed": true, "readings": {"dust": 1.99, "noise": 76}}
+{"id": 186, "site_id": 3, "date": "2025-06-07", "passed": true, "readings": {"dust": 2.92, "noise": 74}}
+{"id": 187, "site_id": 1, "date": "2025-10-03", "passed": false, "readings": {"dust": 3.28, "noise": 85}, "notes": "dust above limit"}
+{"id": 188, "site_id": 5, "date": "2025-05-07", "passed": true, "readings": {"dust": 1.89, "noise": 62}}
+{"id": 189, "site_id": 1, "date": "2025-10-03", "passed": true, "readings": {"dust": 0.29, "noise": 92}}
+{"id": 190, "site_id": 5, "date": "2025-09-24", "passed": true, "readings": {"dust": 1.13, "noise": 58}}
+{"id": 191, "site_id": 3, "date": "2025-11-29", "passed": true, "readings": {"dust": 2.33, "noise": 66}}
+{"id": 192, "site_id": 5, "date": "2025-02-12", "passed": false, "readings": {"dust": 3.79, "noise": 59}, "notes": "loose guard rail"}
+{"id": 193, "site_id": 1, "date": "2025-05-18", "passed": true, "readings": {"dust": 1.45, "noise": 92}}
+{"id": 194, "site_id": 6, "date": "2025-09-26", "passed": true, "readings": {"dust": 3.64, "noise": 85}}
+{"id": 195, "site_id": 6, "date": "2025-04-12", "passed": true, "readings": {"dust": 2.01, "noise": 59}}
+{"id": 196, "site_id": 5, "date": "2025-05-30", "passed": true, "readings": {"dust": 3.77, "noise": 96}}
+{"id": 197, "site_id": 2, "date": "2025-12-07", "passed": true, "readings": {"dust": 0.2, "noise": 59}}
+{"id": 198, "site_id": 2, "date": "2025-08-11", "passed": false, "readings": {"dust": 0.33, "noise": 80}, "notes": "loose guard rail"}
+{"id": 199, "site_id": 4, "date": "2025-02-13", "passed": true, "readings": {"dust": 1.53, "noise": 59}}
+{"id": 200, "site_id": 3, "date": "2025-03-19", "passed": true, "readings": {"dust": 2.99, "noise": 68}}
+{"id": 201, "site_id": 1, "date": "2025-02-21", "passed": true, "readings": {"dust": 0.44, "noise": 59}}
+{"id": 202, "site_id": 6, "date": "2025-07-05", "passed": true, "readings": {"dust": 2.73, "noise": 76}}
+{"id": 203, "site_id": 3, "date": "2025-10-07", "passed": true, "readings": {"dust": 3.58, "noise": 67}}
+{"id": 204, "site_id": 3, "date": "2025-11-11", "passed": true, "readings": {"dust": 3.9, "noise": 91}}
+{"id": 205, "site_id": 6, "date": "2025-07-25", "passed": true, "readings": {"dust": 3.01, "noise": 80}}
+{"id": 206, "site_id": 6, "date": "2025-02-14", "passed": true, "readings": {"dust": 3.18, "noise": 92}}
+{"id": 207, "site_id": 6, "date": "2025-11-24", "passed": false, "readings": {"dust": 1.57, "noise": 63}, "notes": "loose guard rail"}
+{"id": 208, "site_id": 2, "date": "2025-05-19", "passed": true, "readings": {"dust": 0.63, "noise": 84}}
+{"id": 209, "site_id": 4, "date": "2025-03-06", "passed": true, "readings": {"dust": 0.35, "noise": 87}}
+{"id": 210, "site_id": 4, "date": "2025-08-25", "passed": true, "readings": {"dust": 2.31, "noise": 69}}
+{"id": 211, "site_id": 3, "date": "2025-11-13", "passed": true, "readings": {"dust": 0.4, "noise": 84}}
+{"id": 212, "site_id": 5, "date": "2025-07-31", "passed": true, "readings": {"dust": 0.67, "noise": 78}}
+{"id": 213, "site_id": 3, "date": "2025-12-31", "passed": true, "readings": {"dust": 1.81, "noise": 89}}
+{"id": 214, "site_id": 2, "date": "2025-06-12", "passed": true, "readings": {"dust": 3.36, "noise": 58}}
+{"id": 215, "site_id": 2, "date": "2025-07-06", "passed": true, "readings": {"dust": 2.16, "noise": 89}}
+{"id": 216, "site_id": 6, "date": "2025-02-21", "passed": true, "readings": {"dust": 3.46, "noise": 60}}
+{"id": 217, "site_id": 3, "date": "2025-10-16", "passed": false, "readings": {"dust": 1.24, "noise": 65}, "notes": "loose guard rail"}
+{"id": 218, "site_id": 1, "date": "2025-09-26", "passed": true, "readings": {"dust": 2.66, "noise": 58}}
+{"id": 219, "site_id": 4, "date": "2025-11-10", "passed": true, "readings": {"dust": 0.77, "noise": 63}}
+{"id": 220, "site_id": 6, "date": "2025-03-18", "passed": true, "readings": {"dust": 0.69, "noise": 91}}
+{"id": 221, "site_id": 2, "date": "2025-10-12", "passed": true, "readings": {"dust": 2.32, "noise": 83}}
+{"id": 222, "site_id": 3, "date": "2025-02-01", "passed": true, "readings": {"dust": 0.84, "noise": 67}}
+{"id": 223, "site_id": 2, "date": "2025-05-01", "passed": true, "readings": {"dust": 2.21, "noise": 59}}
+{"id": 224, "site_id": 6, "date": "2025-12-05", "passed": true, "readings": {"dust": 1.28, "noise": 82}}
+{"id": 225, "site_id": 5, "date": "2025-12-27", "passed": true, "readings": {"dust": 3.59, "noise": 95}}
+{"id": 226, "site_id": 3, "date": "2025-05-01", "passed": true, "readings": {"dust": 3.41, "noise": 84}}
+{"id": 227, "site_id": 5, "date": "2025-11-01", "passed": true, "readings": {"dust": 1.69, "noise": 74}}
+{"id": 228, "site_id": 1, "date": "2025-12-11", "passed": true, "readings": {"dust": 1.88, "noise": 67}}
+{"id": 229, "site_id": 3, "date": "2025-11-06", "passed": true, "readings": {"dust": 0.72, "noise": 75}}
+{"id": 230, "site_id": 5, "date": "2025-08-24", "passed": true, "readings": {"dust": 3.4, "noise": 69}}
+{"id": 231, "site_id": 6, "date": "2025-04-06", "passed": false, "readings": {"dust": 2.68, "noise": 92}, "notes": "dust above limit"}
+{"id": 232, "site_id": 4, "date": "2025-04-05", "passed": false, "readings": {"dust": 3.17, "noise": 80}, "notes": "loose guard rail"}
+{"id": 233, "site_id": 2, "date": "2025-01-12", "passed": false, "readings": {"dust": 3.0, "noise": 77}, "notes": "dust above limit"}
+{"id": 234, "site_id": 6, "date": "2025-12-01", "passed": true, "readings": {"dust": 2.66, "noise": 79}}
+{"id": 235, "site_id": 4, "date": "2025-03-03", "passed": true, "readings": {"dust": 3.7, "noise": 76}}
+{"id": 236, "site_id": 2, "date": "2025-12-28", "passed": true, "readings": {"dust": 3.42, "noise": 64}}
+{"id": 237, "site_id": 6, "date": "2025-02-23", "passed": true, "readings": {"dust": 1.96, "noise": 66}}
+{"id": 238, "site_id": 5, "date": "2025-02-15", "passed": true, "readings": {"dust": 2.61, "noise": 69}}
+{"id": 239, "site_id": 6, "date": "2025-12-22", "passed": true, "readings": {"dust": 2.81, "noise": 59}}
+{"id": 240, "site_id": 5, "date": "2025-04-19", "passed": true, "readings": {"dust": 3.31, "noise": 79}}

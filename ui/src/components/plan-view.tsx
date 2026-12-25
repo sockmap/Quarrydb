@@ -43,7 +43,7 @@ export function PlanView({ plan, stage, busy, onStage, onMeasure }: PlanViewProp
   return (
     <div className="h-full overflow-auto">
       <div className="sticky left-0 flex flex-wrap items-center gap-2 px-4 pt-3">
-        <div role="group" aria-label="Plan stage" className="flex rounded-[3px] border border-line bg-face p-0.5">
+        <div role="group" aria-label="Plan stage" className="flex border border-line bg-face p-0.5">
           {(
             [
               ["optimized", "Optimized"],
@@ -56,7 +56,7 @@ export function PlanView({ plan, stage, busy, onStage, onMeasure }: PlanViewProp
               aria-pressed={stage === value}
               onClick={() => onStage(value)}
               className={cn(
-                "h-7 rounded-[2px] px-2.5 text-[13px] font-medium text-muted transition-colors hover:text-ink",
+                "h-7 px-2.5 text-[13px] font-medium text-muted transition-colors hover:text-ink",
                 stage === value && "bg-ink text-face hover:text-face",
               )}
             >
@@ -88,13 +88,13 @@ function PlanStep({ node, total }: { node: PlanNode; total: number }) {
     <li>
       <div
         className={cn(
-          "w-[min(34rem,calc(100vw-4.5rem))] animate-settle rounded-[3px] border border-line bg-face",
-          scan && "border-b-4 border-b-lichen",
+          "w-[min(34rem,calc(100vw-4.5rem))] animate-settle border border-line border-l-4 border-l-line bg-cut",
+          scan && "border-l-slate",
         )}
       >
         <div className="flex items-center gap-2 px-3 pt-2">
-          <StepIcon size={20} weight="duotone" className="shrink-0 text-lichen" aria-hidden />
-          <h3 className="font-display font-semibold">{node.operator}</h3>
+          <StepIcon size={20} weight="duotone" className="shrink-0 text-slate" aria-hidden />
+          <h3 className="font-display text-[17px] leading-tight font-bold">{node.operator}</h3>
           {node.measured && (
             <span className="ml-auto text-[13px] text-muted tabular-nums">
               {plural(node.measured.rows, "row")}, {formatDuration(node.measured.self_ms)}
@@ -110,8 +110,8 @@ function PlanStep({ node, total }: { node: PlanNode; total: number }) {
           ))}
         </dl>
         {share !== null && (
-          <div className="h-1.5 bg-cut">
-            <div className="h-full bg-signal" style={{ width: `${Math.max(share * 100, 0.5)}%` }} />
+          <div className="h-1 bg-line/40">
+            <div className="h-full bg-rust" style={{ width: `${Math.max(share * 100, 0.5)}%` }} />
           </div>
         )}
       </div>

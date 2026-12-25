@@ -40,8 +40,8 @@ export function SchemaBrowser(props: SchemaBrowserProps) {
   const { catalog, problem, loading, onReload } = props;
   return (
     <div className="flex h-full flex-col">
-      <div className="flex h-11 shrink-0 items-center justify-between border-b border-line pr-1.5 pl-4">
-        <h2 className="font-display text-[15px] font-semibold">
+      <div className="flex h-11 shrink-0 bg-stone lg:h-10 items-center justify-between border-b border-line pr-1.5 pl-4">
+        <h2 className="font-display text-[17px] font-bold">
           Tables{catalog && <span className="ml-1.5 font-normal text-muted">{catalog.tables.length}</span>}
         </h2>
         <Tooltip label="Read the folder again">
@@ -68,7 +68,7 @@ function Placeholder() {
     <div role="status" className="space-y-3 p-4">
       <span className="sr-only">Reading the data folder</span>
       {[70, 52, 61, 44].map((width) => (
-        <div key={width} className="h-5 animate-pulse rounded-[2px] bg-cut" style={{ width: `${width}%` }} />
+        <div key={width} className="h-5 animate-pulse bg-line/50" style={{ width: `${width}%` }} />
       ))}
     </div>
   );
@@ -98,7 +98,7 @@ function TableList({ tables, onPreview, onInsert }: SchemaBrowserProps & { table
             />
           ) : (
             <div className="flex gap-2 px-4 py-2.5 text-sm">
-              <WarningDiamondIcon size={18} weight="duotone" className="mt-0.5 shrink-0 text-rust" aria-hidden />
+              <WarningDiamondIcon size={18} weight="duotone" className="mt-0.5 shrink-0 text-alarm" aria-hidden />
               <div className="min-w-0">
                 <p className="truncate font-medium">{table.name}</p>
                 <p className="break-words text-muted">{table.error}</p>
@@ -125,13 +125,13 @@ function TableEntry({ table, reference, startOpen, onPreview, onInsert }: TableE
   const FileIcon = table.format === "JSONL" ? BracketsCurlyIcon : FileCsvIcon;
   return (
     <>
-      <div className="flex items-center gap-1 pr-1.5 hover:bg-cut">
+      <div className="flex items-center gap-1 pr-1.5 hover:bg-face">
         <button
           type="button"
           aria-expanded={open}
           aria-controls={panel}
           onClick={() => setOpen(!open)}
-          className="flex min-w-0 flex-1 items-center gap-2 py-2.5 pl-2.5 text-left focus-visible:-outline-offset-2"
+          className="flex min-w-0 flex-1 items-center gap-2 py-2 pl-2 lg:py-1.5 text-left focus-visible:-outline-offset-2"
         >
           <CaretRightIcon
             size={12}
@@ -139,9 +139,9 @@ function TableEntry({ table, reference, startOpen, onPreview, onInsert }: TableE
             className={cn("shrink-0 text-muted transition-transform", open && "rotate-90")}
             aria-hidden
           />
-          <FileIcon size={20} weight="duotone" className="shrink-0 text-lichen" aria-hidden />
+          <FileIcon size={20} weight="duotone" className="shrink-0 text-slate" aria-hidden />
           <span className="min-w-0">
-            <span className="block truncate text-sm font-semibold">{table.name}</span>
+            <span className="block truncate text-[13px] font-semibold">{table.name}</span>
             <span className="block truncate text-xs text-muted">
               {plural(table.rows, "row")}, {formatBytes(table.bytes)}
             </span>
@@ -168,7 +168,7 @@ function TableEntry({ table, reference, startOpen, onPreview, onInsert }: TableE
                   type="button"
                   onClick={() => onInsert(quoteName(column.name))}
                   title={`${column.type}, ${formatCount(column.nulls)} null. Insert into the query`}
-                  className="flex w-full items-center gap-2 py-1 pr-3 pl-8 text-left text-[13px] hover:bg-cut focus-visible:-outline-offset-2"
+                  className="flex w-full items-center gap-2 py-1.5 pr-3 pl-7 lg:py-0.5 text-left text-[13px] hover:bg-face focus-visible:-outline-offset-2"
                 >
                   <TypeIcon size={15} weight="duotone" className="shrink-0 text-muted" aria-hidden />
                   <span className="min-w-0 flex-1 truncate font-mono">{column.name}</span>

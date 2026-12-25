@@ -133,11 +133,11 @@ export function Workbench() {
 
   return (
     <div className="flex h-dvh flex-col">
-      <header className="flex h-13 shrink-0 items-center gap-2.5 bg-basalt pr-2 pl-3 text-white sm:pl-4">
-        <img src="/logo.svg" alt="" className="size-8" />
-        <h1 className="font-display text-xl font-semibold tracking-tight">Quarrydb</h1>
+      <header className="flex h-12 shrink-0 items-center gap-2.5 border-b-[3px] border-brand bg-iron pr-1 pl-3 text-white lg:h-11">
+        <img src="/logo.svg" alt="" className="size-6" />
+        <h1 className="font-display text-[22px] leading-none font-bold">Quarrydb</h1>
         {catalog && (
-          <p className="min-w-0 truncate border-l border-white/20 pl-2.5 text-sm text-[#c3cdcd]">{catalog.folder}</p>
+          <p className="min-w-0 truncate border-l border-white/20 pl-2.5 text-sm text-[#cfc5bc]">{catalog.folder}</p>
         )}
         <div className="ml-auto flex items-center gap-1">
           <Button variant="header" size="small" className="lg:hidden" onClick={() => setBrowsing(true)}>
@@ -162,7 +162,7 @@ export function Workbench() {
       </header>
 
       <div className="flex min-h-0 flex-1">
-        <aside aria-label="Tables" className="hidden w-72 shrink-0 border-r border-line bg-face lg:block">
+        <aside aria-label="Tables" className="hidden w-64 shrink-0 border-r-2 border-line bg-cut lg:block">
           {browser}
         </aside>
         <Sheet open={browsing} onOpenChange={setBrowsing} title={catalog?.folder ?? "Data folder"} side="left">
@@ -171,6 +171,22 @@ export function Workbench() {
 
         <main className="flex min-w-0 flex-1 flex-col">
           <section aria-label="Query" className="flex h-[36%] min-h-44 shrink-0 flex-col bg-face">
+            <div className="flex h-12 shrink-0 items-center gap-3 border-b border-line bg-cut px-2 lg:h-10">
+              {running ? (
+                <Button onClick={cancel}>
+                  <StopIcon size={18} weight="duotone" aria-hidden />
+                  Cancel
+                </Button>
+              ) : (
+                <Button variant="rust" onClick={runEditor} disabled={!draft.trim()}>
+                  <PlayIcon size={18} weight="duotone" aria-hidden />
+                  Run
+                </Button>
+              )}
+              <span className="hidden text-[13px] text-muted sm:inline">
+                Ctrl+Enter. Select part of the text to run only that.
+              </span>
+            </div>
             <div className="min-h-0 flex-1">
               <SqlEditor
                 ref={editor}
@@ -182,30 +198,14 @@ export function Workbench() {
                 onRun={runEditor}
               />
             </div>
-            <div className="flex h-13 shrink-0 items-center gap-3 border-t border-line px-3">
-              {running ? (
-                <Button onClick={cancel}>
-                  <StopIcon size={18} weight="duotone" aria-hidden />
-                  Cancel
-                </Button>
-              ) : (
-                <Button variant="signal" onClick={runEditor} disabled={!draft.trim()}>
-                  <PlayIcon size={18} weight="duotone" aria-hidden />
-                  Run
-                </Button>
-              )}
-              <span className="hidden text-[13px] text-muted sm:inline">
-                Ctrl+Enter. Select part of the text to run only that.
-              </span>
-            </div>
           </section>
 
           <div aria-hidden className="relative h-[3px] shrink-0 overflow-hidden bg-line">
-            {running && <div className="absolute inset-y-0 w-1/4 animate-dig bg-signal" />}
+            {running && <div className="absolute inset-y-0 w-1/4 animate-dig bg-rust" />}
           </div>
 
-          <Tabs value={tab} onValueChange={openTab} className="flex min-h-0 flex-1 flex-col">
-            <div className="flex shrink-0 items-center border-b border-line pr-2 pl-1">
+          <Tabs value={tab} onValueChange={openTab} className="flex min-h-0 flex-1 flex-col bg-face">
+            <div className="flex shrink-0 items-center bg-stone pr-1">
               <TabsList>
                 <TabsTrigger value="results">
                   <RowsIcon size={18} weight="duotone" aria-hidden />
@@ -246,7 +246,31 @@ export function Workbench() {
           </Tabs>
         </main>
       </div>
+      <StatusBar catalog={catalog} rows={rows} running={running} failed={problem !== null} />
     </div>
+  );
+}
+
+interface StatusBarProps {
+  catalog: Catalog | null;
+  rows: RowsResult | null;
+  running: boolean;
+  failed: boolean;
+}
+
+function StatusBar({ catalog, rows, running, failed }: StatusBarProps) {
+  const state = running ? "Running" : failed ? "Stopped" : "Ready";
+  return (
+    <footer className="flex h-6 shrink-0 items-center gap-4 overflow-hidden bg-iron px-3 font-mono text-[11px] whitespace-nowrap text-[#cfc5bc]">
+      <span>{state}</span>
+      {catalog && <span>{plural(catalog.tables.length, "table")}</span>}
+      {rows && !failed && (
+        <>
+          <span>{plural(rows.rows_scanned, "row")} read</span>
+          <span>{formatDuration(rows.elapsed_ms)}</span>
+        </>
+      )}
+    </footer>
   );
 }
 
@@ -255,7 +279,6 @@ function ResultActions({ rows }: { rows: RowsResult }) {
     <div className="ml-auto flex min-w-0 items-center gap-2">
       <p role="status" className="min-w-0 truncate text-[13px] text-muted tabular-nums">
         {rows.truncated ? `First ${plural(rows.rows.length, "row")}` : plural(rows.rows.length, "row")}
-        <span className="hidden sm:inline">, {formatDuration(rows.elapsed_ms)}</span>
       </p>
       <Tooltip label="Save the rows shown here as CSV">
         <Button

@@ -1,8 +1,8 @@
 @import "tailwindcss";
-@import "@fontsource/barlow/latin-400.css";
-@import "@fontsource/barlow/latin-500.css";
-@import "@fontsource/barlow/latin-600.css";
-@import "@fontsource/barlow-semi-condensed/latin-600.css";
+@import "@fontsource/rokkitt/latin-700.css";
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-600.css";
 @import "@fontsource/ibm-plex-mono/latin-400.css";
 @import "@fontsource/ibm-plex-mono/latin-600.css";
 
@@ -10,28 +10,30 @@
 
 :root {
   color-scheme: light;
-  --stone: #e4e8e8;
-  --face: #f9faf9;
-  --cut: #eef1f0;
-  --line: #c9d1d1;
-  --ink: #1c2426;
-  --muted: #556467;
-  --signal: #f5c400;
-  --lichen: #23665a;
-  --rust: #a63a1a;
+  --stone: #cbc6bf;
+  --face: #f0eeeb;
+  --cut: #dfdbd6;
+  --line: #a59d94;
+  --ink: #26201d;
+  --muted: #51473f;
+  --rust: #9e3a14;
+  --slate: #37506a;
+  --ochre: #6f4a00;
+  --alarm: #a00f2d;
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
-  --stone: #12181a;
-  --face: #1b2325;
-  --cut: #232d30;
-  --line: #37454a;
-  --ink: #e6ebea;
-  --muted: #9dabad;
-  --signal: #f5c400;
-  --lichen: #7fc8b7;
-  --rust: #f39270;
+  --stone: #171311;
+  --face: #211c19;
+  --cut: #302925;
+  --line: #53473f;
+  --ink: #ede7e0;
+  --muted: #b5a99f;
+  --rust: #ec8152;
+  --slate: #9dbad3;
+  --ochre: #dfb260;
+  --alarm: #ff8f98;
 }
 
 @theme inline {
@@ -41,12 +43,14 @@
   --color-line: var(--line);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
-  --color-signal: var(--signal);
-  --color-lichen: var(--lichen);
   --color-rust: var(--rust);
-  --color-basalt: #1c2426;
-  --font-sans: "Barlow", system-ui, sans-serif;
-  --font-display: "Barlow Semi Condensed", "Barlow", system-ui, sans-serif;
+  --color-slate: var(--slate);
+  --color-ochre: var(--ochre);
+  --color-alarm: var(--alarm);
+  --color-iron: #2a211d;
+  --color-brand: #a63d16;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-display: "Rokkitt", Rockwell, "Roboto Slab", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
   --animate-settle: settle 180ms ease-out;
   --animate-dig: dig 1.1s ease-in-out infinite;
@@ -79,11 +83,11 @@
     background: var(--stone);
     color: var(--ink);
     font-family: var(--font-sans);
-    font-size: 15px;
+    font-size: 14px;
   }
 
   :focus-visible {
-    outline: 2px solid var(--lichen);
+    outline: 2px solid var(--slate);
     outline-offset: 2px;
   }
 

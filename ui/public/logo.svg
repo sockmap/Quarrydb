@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Quarrydb">
-  <path d="M4 4h40v40H4z" fill="#1c2426"/>
-  <path d="M4 14h10v8h9v8h9v8h12v6H4z" fill="#6d7f82"/>
-  <path d="M4 22h10v8h9v8h9v6H4z" fill="#a9b6b7"/>
-  <path d="M4 32h10v6h9v6H4z" fill="#e3e8e7"/>
-  <path d="M32 22h8v8h-8z" fill="#f5c400"/>
+  <path d="M2 2h44v44H2z" fill="#a63d16"/>
+  <path d="M10 10h28v28h-8v-8h-8v-4h8v-8H18v12h4v8H10z" fill="#f0eeeb"/>
+  <path d="M30 30h8v8h-8z" fill="#2a211d"/>
+  <path d="M22 30h8v8h-8z" fill="#cbc6bf"/>
 </svg>

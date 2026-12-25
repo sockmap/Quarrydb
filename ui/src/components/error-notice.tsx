@@ -21,7 +21,7 @@ export function ErrorNotice({ problem, action }: ErrorNoticeProps) {
   const { place } = problem;
   return (
     <div role="alert" className="flex animate-settle gap-3 p-4">
-      <WarningOctagonIcon size={24} weight="duotone" className="shrink-0 text-rust" aria-hidden />
+      <WarningOctagonIcon size={24} weight="duotone" className="shrink-0 text-alarm" aria-hidden />
       <div className="min-w-0 max-w-[65ch] text-sm">
         <p className="font-semibold">{titles[problem.kind] ?? "The query failed"}</p>
         <p className="mt-0.5 break-words">

@@ -40,23 +40,23 @@ const dialectWords = {
 };
 
 const highlight = HighlightStyle.define([
-  { tag: tags.keyword, color: "var(--lichen)", fontWeight: "600" },
-  { tag: [tags.string, tags.special(tags.string)], color: "var(--rust)" },
-  { tag: [tags.number, tags.bool, tags.null], color: "var(--rust)" },
+  { tag: tags.keyword, color: "var(--rust)", fontWeight: "600" },
+  { tag: [tags.string, tags.special(tags.string)], color: "var(--ochre)" },
+  { tag: [tags.number, tags.bool, tags.null], color: "var(--ochre)" },
   { tag: tags.comment, color: "var(--muted)", fontStyle: "italic" },
-  { tag: [tags.typeName, tags.standard(tags.name)], color: "var(--lichen)" },
+  { tag: [tags.typeName, tags.standard(tags.name)], color: "var(--slate)" },
 ]);
 
 const theme = EditorView.theme({
-  "&": { height: "100%", fontSize: "14px", backgroundColor: "var(--face)", color: "var(--ink)" },
+  "&": { height: "100%", fontSize: "13.5px", backgroundColor: "var(--face)", color: "var(--ink)" },
   "&.cm-focused": { outline: "none" },
   ".cm-scroller": { fontFamily: "var(--font-mono)", lineHeight: "1.6" },
-  ".cm-content": { padding: "12px 0", caretColor: "var(--ink)" },
+  ".cm-content": { padding: "8px 0", caretColor: "var(--ink)" },
   ".cm-cursor": { borderLeftColor: "var(--ink)", borderLeftWidth: "2px" },
-  ".cm-gutters": { backgroundColor: "var(--face)", color: "var(--muted)", border: "none", paddingLeft: "6px" },
+  ".cm-gutters": { backgroundColor: "var(--cut)", color: "var(--muted)", border: "none", borderRight: "1px solid var(--line)", padding: "0 6px" },
   ".cm-activeLine": { backgroundColor: "color-mix(in srgb, var(--cut) 60%, transparent)" },
   ".cm-selectionBackground, &.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground": {
-    backgroundColor: "color-mix(in srgb, var(--signal) 38%, transparent)",
+    backgroundColor: "color-mix(in srgb, var(--rust) 26%, transparent)",
   },
   ".cm-placeholder": { color: "var(--muted)" },
   ".cm-tooltip": {
@@ -64,11 +64,10 @@ const theme = EditorView.theme({
     backgroundColor: "var(--face)",
     color: "var(--ink)",
     border: "1px solid var(--line)",
-    borderRadius: "3px",
     boxShadow: "0 6px 20px rgb(0 0 0 / 0.18)",
   },
   ".cm-tooltip.cm-tooltip-autocomplete > ul": { fontFamily: "var(--font-mono)" },
-  ".cm-tooltip-autocomplete ul li[aria-selected]": { backgroundColor: "var(--signal)", color: "#1c2426" },
+  ".cm-tooltip-autocomplete ul li[aria-selected]": { backgroundColor: "var(--rust)", color: "var(--face)" },
 });
 
 function namespace(catalog: Catalog): SQLNamespace {

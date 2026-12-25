@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 import { cellText } from "@/lib/format";
 import { Sheet } from "./ui/sheet";
 
-const ROW_HEIGHT = 30;
+const ROW_HEIGHT = 26;
 const SAMPLE = 200;
 
 interface Position {
@@ -90,7 +90,7 @@ export function ResultsGrid({ result }: { result: RowsResult }) {
         aria-activedescendant={rows.length > 0 ? `cell-${active.row}-${active.column}` : undefined}
         tabIndex={0}
         onKeyDown={onKeyDown}
-        className="group h-full overflow-auto font-mono text-[13px] focus-visible:-outline-offset-2"
+        className="group h-full overflow-auto font-mono text-[12.5px] focus-visible:-outline-offset-2"
       >
         <div className="w-max min-w-full">
           <div
@@ -104,7 +104,7 @@ export function ResultsGrid({ result }: { result: RowsResult }) {
               <div
                 key={index}
                 role="columnheader"
-                className={cn("min-w-0 border-r border-line px-2.5 py-1.5 leading-tight", isNumeric(column) && "text-right")}
+                className={cn("min-w-0 border-r border-line px-2.5 py-1 leading-tight", isNumeric(column) && "text-right")}
               >
                 <div className="truncate font-semibold" title={column.name}>
                   {column.name}
@@ -126,7 +126,7 @@ export function ResultsGrid({ result }: { result: RowsResult }) {
                   transform: `translateY(${item.start}px)`,
                 }}
               >
-                <div className="border-r border-line px-2 text-right leading-[30px] text-muted select-none">
+                <div className="border-r border-line px-2 text-right leading-[26px] text-muted select-none">
                   {item.index + 1}
                 </div>
                 {columns.map((column, index) => (
@@ -190,10 +190,10 @@ function GridCell({ id, value, numeric, active, onSelect, onOpen }: GridCellProp
       onClick={onSelect}
       onDoubleClick={onOpen}
       className={cn(
-        "truncate border-r border-line/60 px-2.5 leading-[30px]",
+        "truncate border-r border-line/60 px-2.5 leading-[26px]",
         numeric && "text-right tabular-nums",
         value === null && "text-muted italic",
-        active && "group-focus:bg-signal/30 group-focus:shadow-[inset_0_0_0_2px_var(--signal)]",
+        active && "group-focus:bg-rust/30 group-focus:shadow-[inset_0_0_0_2px_var(--rust)]",
       )}
     >
       {cellText(value)}

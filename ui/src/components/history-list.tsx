@@ -35,7 +35,7 @@ export function HistoryList({ history, onOpen, onClear }: HistoryListProps) {
                 <OutcomeIcon
                   size={18}
                   weight="duotone"
-                  className={entry.failed ? "mt-0.5 shrink-0 text-rust" : "mt-0.5 shrink-0 text-lichen"}
+                  className={entry.failed ? "mt-0.5 shrink-0 text-alarm" : "mt-0.5 shrink-0 text-slate"}
                   aria-hidden
                 />
                 <span className="min-w-0 flex-1">

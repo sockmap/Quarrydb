@@ -8,6 +8,7 @@ pub mod lexer;
 pub mod output;
 pub mod parser;
 pub mod plan;
+pub mod server;
 pub mod storage;
 mod suggest;
 pub mod value;

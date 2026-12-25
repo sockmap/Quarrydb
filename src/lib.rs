@@ -4,6 +4,7 @@ pub mod expr;
 pub mod functions;
 pub mod lexer;
 pub mod parser;
+pub mod plan;
 pub mod storage;
 mod suggest;
 pub mod value;

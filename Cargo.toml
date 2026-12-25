@@ -2,7 +2,6 @@
 name = "quarrydb"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.90"
 description = "A local SQL engine for CSV and JSON Lines files"
 publish = false
 default-run = "quarry"
